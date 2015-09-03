@@ -1,0 +1,1 @@
+I feel that the steps that have been taken toward problem solving has been sufficient. The expectations are high on problem solving so you don't learn to give up. This is what I expect of problem solving. Writing programs, on the other hand, is quite different. You will use a lot of problem solving skills while writing program, that is the essential part.
