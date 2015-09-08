@@ -1,0 +1,3 @@
+1. Version control is the management of software with different versions of software installed.
+2. Version control is good for old and new computers. For example, if you have a computer with windows 10, but when you go to your buddie's home to use their computer but they have Windows 7 with updates needing to be installed.
+3. We will use version control in class for experience with all types of software on computers, you need to know how to at least use 2 versions of the same program.
